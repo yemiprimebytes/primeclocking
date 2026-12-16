@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kiosk — Clockify</title>
+  <link rel="stylesheet" href="assets/css/design-system.css?v=4" />
+  <script src="https://unpkg.com/htmx.org@2.0.0"></script>
+</head>
+<body style="background:var(--clr-bg-body);">
+  <div id="toast-container" class="toast-container"></div>
+
+  <div class="kiosk">
+    <div class="kiosk__card">
+      <div class="kiosk__avatar">AR</div>
+      <h1 class="kiosk__name">Alex Rivera</h1>
+      <p class="kiosk__subtitle">Clock in to Westside<br />Branch</p>
+
+      <div class="kiosk__actions">
+        <button class="kiosk-btn kiosk-btn--green" onclick="kioskAction('Alex Rivera','clocked in')">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="8 12 11 15 16 9"/></svg>
+          Clock in
+        </button>
+        <button class="kiosk-btn kiosk-btn--teal" onclick="kioskAction('Alex Rivera','switched')">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+          Switch
+        </button>
+        <button class="kiosk-btn kiosk-btn--orange" onclick="kioskAction('Alex Rivera','started a break')">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+          Start break
+        </button>
+      </div>
+
+      <div class="kiosk__meta">
+        <button class="kiosk__member" onclick="kioskAction('Sam Chen','clocked in')">
+          <span class="avatar">SC</span><span>Sam Chen</span>
+        </button>
+        <button class="kiosk__member" onclick="kioskAction('Jordan Lee','clocked in')">
+          <span class="avatar">JL</span><span>Jordan Lee</span>
+        </button>
+        <button class="kiosk__member" onclick="kioskAction('Taylor Kim','clocked in')">
+          <span class="avatar">TK</span><span>Taylor Kim</span>
+        </button>
+      </div>
+
+      <button class="btn btn--ghost w-100" style="margin-top:1rem;" onclick="location.href='dashboard.html'">
+        <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7" fill="none" stroke="currentColor" stroke-width="2"/></svg> Return to dashboard
+      </button>
+    </div>
+
+    <p style="text-align:center; color:var(--clr-text-muted); font-size:var(--font-size-sm); margin-top:1rem;">Kiosk mode &mdash; shared device for team time clock.</p>
+  </div>
+
+  <script src="assets/js/app.js"></script>
+  <script>
+    function kioskAction(name, action){
+      toast(`${name} ${action}`);
+    }
+  </script>
+</body>
+</html>
