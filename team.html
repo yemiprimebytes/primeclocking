@@ -4,8 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Team — Clockify</title>
-  <link rel="stylesheet" href="assets/css/design-system.css?v=8">
-  
+  <link rel="stylesheet" href="assets/css/design-system.css?v=14">
   <script src="https://unpkg.com/htmx.org@2.0.0"></script>
 </head>
 <body>
@@ -13,180 +12,515 @@
 
   <div class="app team-page">
     <aside class="sidebar team-sidebar">
-    <div class="sidebar__brand">
-      <a href="dashboard.html" aria-label="Clockify">
-        <span class="sidebar__logo" aria-hidden="true">C</span>
-        <span>clockify</span>
-      </a>
-    </div>
-    <nav class="sidebar__nav">
-      <div class="sidebar__section-title">Time tracking</div>
-      <a class="sidebar__item" href="timer.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none"  stroke-width="2"/><polyline points="12 6 12 12 16 14" fill="none"  stroke-width="2"/></svg>Timer</span></a>
-      <a class="sidebar__item" href="timesheet.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" fill="none"  stroke-width="2"/><line x1="16" y1="16" x2="12" y2="20"  stroke-width="2"/><line x1="12" y1="20" x2="8" y2="12"  stroke-width="2"/></svg>Timesheet</span></a>
-      <a class="sidebar__item" href="calendar.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2" fill="none"  stroke-width="2"/><line x1="16" y1="2" x2="16" y2="6"  stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6"  stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10"  stroke-width="2"/></svg>Calendar</span></a>
-      <a class="sidebar__item" href="activity.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" fill="none"  stroke-width="2"/></svg>Activity</span></a>
-      <div class="sidebar__section-title">Reports &amp; invoicing</div>
-      <a class="sidebar__item" href="reports.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="5"  stroke-width="2"/><line x1="12" y1="20" x2="12" y2="5"  stroke-width="2"/><line x1="6" y1="20" x2="6" y2="5"  stroke-width="2"/></svg>Reports</span></a>
-      <a class="sidebar__item" href="invoicing.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="none"  stroke-width="2"/></svg>Invoicing</span></a>
-      <div class="sidebar__section-title">Team &amp; planning</div>
-      <a class="sidebar__item sidebar__item--active" href="team.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" fill="none"  stroke-width="2"/><circle cx="9" cy="7" r="4" fill="none"  stroke-width="2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87" fill="none"  stroke-width="2"/><path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none"  stroke-width="2"/></svg>Team</span></a>
-      <a class="sidebar__item" href="scheduling.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" fill="none"  stroke-width="2"/><line x1="16" y1="2" x2="16" y2="6"  stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6"  stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10"  stroke-width="2"/></svg>Scheduling</span></a>
-      <a class="sidebar__item" href="time-off.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="none"  stroke-width="2"/></svg>Time off</span></a>
-      <div class="sidebar__section-title">Rates &amp; expenses</div>
-      <a class="sidebar__item" href="rates.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"  stroke-width="2"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0-7H6" fill="none"  stroke-width="2"/></svg>Rates</span></a>
-      <a class="sidebar__item" href="expenses.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21"  stroke-width="2"/><line x1="3" y1="12" x2="21" y2="12"  stroke-width="2"/><path d="M7 17H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3m3 4v5.5m6-4.5V17h3m-3-3h-3" fill="none"  stroke-width="2"/></svg>Expenses</span></a>
-    </nav>
-    <div class="sidebar__footer">
-      <button class="sidebar__logout" onclick="location.href='login.html'">
-        <span>Log out</span>
-        <svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" fill="none"  stroke-width="2"/><polyline points="16 17 21 12 16 7" fill="none"  stroke-width="2"/><line x1="21" y1="12" x2="9" y2="12" fill="none"  stroke-width="2"/></svg>
-      </button>
-    </div>
-  </aside>
-
-  <div class="main">
-    <header class="header">
-      <div class="header__left">
-        <button class="btn btn--ghost" onclick="toggleSidebar()" aria-label="Toggle sidebar" style="padding:0.4rem; display:none;">
-          <svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12"  stroke-width="2"/><line x1="3" y1="6" x2="21" y2="6"  stroke-width="2"/><line x1="3" y1="18" x2="21" y2="18"  stroke-width="2"/></svg>
-        </button>
-        <div class="header__workspace">
-          <span class="header__workspace-mark">A</span>
-          <span>Acme Corp</span><span class="header__workspace-more">&#8943;</span>
-        </div>
+      <div class="sidebar__brand">
+        <a href="dashboard.html" aria-label="Clockify">
+          <span class="sidebar__logo" aria-hidden="true">C</span>
+          <span>clockify</span>
+        </a>
       </div>
-      <div class="header__right">
-        <button class="btn btn--ghost btn--sm" aria-label="Notifications" style="padding:0.4rem;"><svg viewBox="0 0 24 24" style="width:18px; height:18px;"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" fill="none"  stroke-width="2"/><path d="M13.73 21a2 2 0 0 1-3.46 0" fill="none"  stroke-width="2"/></svg></button>
-        <button class="btn btn--ghost" aria-label="User profile">
-          <span class="avatar" style="margin-right:0.5rem;">AR</span>
-          Alex Rivera
+      <nav class="sidebar__nav">
+        <div class="sidebar__section-title">Time tracking</div>
+        <a class="sidebar__item" href="timer.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke-width="2"/><polyline points="12 6 12 12 16 14" fill="none" stroke-width="2"/></svg>Timer</span></a>
+        <a class="sidebar__item" href="timesheet.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" fill="none" stroke-width="2"/><line x1="16" y1="16" x2="12" y2="20" stroke-width="2"/><line x1="12" y1="20" x2="8" y2="12" stroke-width="2"/></svg>Timesheet</span></a>
+        <a class="sidebar__item" href="calendar.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2" fill="none" stroke-width="2"/><line x1="16" y1="2" x2="16" y2="6" stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6" stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10" stroke-width="2"/></svg>Calendar</span></a>
+        <a class="sidebar__item" href="activity.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" fill="none" stroke-width="2"/></svg>Activity</span></a>
+        <div class="sidebar__section-title">Reports &amp; invoicing</div>
+        <a class="sidebar__item" href="reports.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="5" stroke-width="2"/><line x1="12" y1="20" x2="12" y2="5" stroke-width="2"/><line x1="6" y1="20" x2="6" y2="5" stroke-width="2"/></svg>Reports</span></a>
+        <a class="sidebar__item" href="invoicing.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="none" stroke-width="2"/></svg>Invoicing</span></a>
+        <div class="sidebar__section-title">Team &amp; planning</div>
+        <a class="sidebar__item sidebar__item--active" href="team.html"><span class="sidebar__item-content" style="background: #ffffff;"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" fill="none" stroke-width="2"/><circle cx="9" cy="7" r="4" fill="none" stroke-width="2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke-width="2"/><path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke-width="2"/></svg>Team</span></a>
+        <a class="sidebar__item" href="scheduling.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" fill="none" stroke-width="2"/><line x1="16" y1="2" x2="16" y2="6" stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6" stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10" stroke-width="2"/></svg>Scheduling</span></a>
+        <a class="sidebar__item" href="time-off.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="none" stroke-width="2"/></svg>Time off</span></a>
+        <div class="sidebar__section-title">Rates &amp; expenses</div>
+        <a class="sidebar__item" href="rates.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23" stroke-width="2"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0-7H6" fill="none" stroke-width="2"/></svg>Rates</span></a>
+        <a class="sidebar__item" href="expenses.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21" stroke-width="2"/><line x1="3" y1="12" x2="21" y2="12" stroke-width="2"/><path d="M7 17H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3m3 4v5.5m6-4.5V17h3m-3-3h-3" fill="none" stroke-width="2"/></svg>Expenses</span></a>
+      </nav>
+      <div class="sidebar__footer">
+        <button class="sidebar__logout" onclick="location.href='login.html'">
+          <span>Log out</span>
+          <svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" fill="none" stroke-width="2"/><polyline points="16 17 21 12 16 7" fill="none" stroke-width="2"/><line x1="21" y1="12" x2="9" y2="12" fill="none" stroke-width="2"/></svg>
         </button>
       </div>
-    </header>
+    </aside>
 
-    <div class="page">
-      <div class="page__header">
-        <div>
-          <h1 class="page__title">Team</h1>
-          <p class="page__subtitle">Manage team members and their rates.</p>
+    <div class="main">
+      <header class="header">
+        <div class="header__left">
+          <button class="btn btn--ghost" onclick="toggleSidebar()" aria-label="Toggle sidebar" style="padding:0.4rem; display:none;">
+            <svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12" stroke-width="2"/><line x1="3" y1="6" x2="21" y2="6" stroke-width="2"/><line x1="3" y1="18" x2="21" y2="18" stroke-width="2"/></svg>
+          </button>
+          <div class="header__workspace">
+            <span class="header__workspace-mark">A</span>
+            <span>Acme Corp</span><span class="header__workspace-more">&#8943;</span>
+          </div>
         </div>
-        <button class="btn btn--primary" style="background: #f2f6f8; color: #333333; border-color: #f2f6f8;" onclick="addMember()"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"  stroke-width="2"/><line x1="5" y1="12" x2="19" y2="12"  stroke-width="2"/></svg> Invite member</button>
-      </div>
+        <div class="header__right">
+          <button class="btn btn--ghost btn--sm" aria-label="Notifications" style="padding:0.4rem;"><svg viewBox="0 0 24 24" style="width:18px; height:18px;"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" fill="none" stroke-width="2"/><path d="M13.73 21a2 2 0 0 1-3.46 0" fill="none" stroke-width="2"/></svg></button>
+          <button class="btn btn--ghost" aria-label="User profile">
+            <span class="avatar" style="margin-right:0.5rem;">AR</span>
+            Alex Rivera
+          </button>
+        </div>
+      </header>
 
-      <div class="card" style="background: #f2f6f8;">
-        <div class="card__body" style="padding:0;">
-          <table class="table">
-            <thead>
-              <tr><th style="width:64px;"></th><th>Member</th><th style="width:190px;">Role</th><th style="width:160px;">Group</th><th style="width:190px;">Email</th><th style="width:110px;">Status</th><th style="width:120px;">Hourly rate</th><th style="width:120px;">Actions</th></tr>
-            </thead>
-            <tbody id="team-list">
-              <tr>
-                <td><div class="avatar">AR</div></td>
-                <td><strong>Alex Rivera</strong></td>
-                <td><span class="chip chip--solid">Admin</span></td>
-                <td><span class="chip chip--soft">Admins</span></td>
-                <td>alex@example.com</td>
-                <td><span class="badge badge--success">Active</span></td>
-                <td id="tm-1-rate">$85</td>
-                <td>
-                  <div id="tm-1-view" style="display:inline-flex; gap:0.5rem;">
-                    <button class="btn btn--ghost btn--sm" data-edit-toggle data-edit-target="tm-1"><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
-                    <button class="btn btn--ghost btn--sm" data-delete-row><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
-                  </div>
-                  <div id="tm-1-edit" class="d-none">
-                    <div style="display:flex; gap:0.5rem; align-items:end;">
-                      <input type="text" class="form-control small" value="85" style="width:70px;" />
-                      <button class="btn btn--primary btn--sm" hx-post="/api/team/1/rate" hx-swap="none" hx-on::after-request="document.getElementById('tm-1-view').classList.remove('d-none'); document.getElementById('tm-1-edit').classList.add('d-none'); document.getElementById('tm-1-rate').textContent='$'+this.previousElementSibling.value; toast('Rate updated');">Save</button>
-                      <button class="btn btn--ghost btn--sm" data-edit-cancel data-edit-target="tm-1">Cancel</button>
+      <div class="page" style="background: #f2f6f8;">
+        <!-- Tab Navigation -->
+        <div class="team-tabs" style="padding: 0 2rem; background: #ffffff; border-bottom: 1px solid #e4eaee; position: sticky; top: 54px; z-index: 10;">
+          <div style="display: flex; gap: 0; max-width: 100%;">
+            <button class="team-tab-btn active" data-tab="members" style="flex: 1; padding: 1rem 1.5rem; border: none; background: transparent; color: #03a9f4; font-size: 13px; font-weight: 500; cursor: pointer; border-bottom: 2px solid #03a9f4; transition: all 0.15s ease;">Members</button>
+            <button class="team-tab-btn" data-tab="groups" style="flex: 1; padding: 1rem 1.5rem; border: none; background: transparent; color: #999999; font-size: 13px; font-weight: 500; cursor: pointer; border-bottom: 2px solid transparent; transition: all 0.15s ease;">Groups</button>
+            <button class="team-tab-btn" data-tab="reminders" style="flex: 1; padding: 1rem 1.5rem; border: none; background: transparent; color: #999999; font-size: 13px; font-weight: 500; cursor: pointer; border-bottom: 2px solid transparent; transition: all 0.15s ease;">Reminders</button>
+          </div>
+        </div>
+
+        <div style="padding: 1.5rem 2rem;">
+          <!-- Members Tab Content -->
+          <div class="tab-content active" id="members-tab">
+            <div class="page__header" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+              <div>
+                <h1 class="page__title" style="font-size: 24px; font-weight: 400; color: #333333; margin: 0; letter-spacing: -0.02em;">Team</h1>
+                <p class="page__subtitle" style="font-size: 13px; color: #999999; margin: 4px 0 0 0;">Manage team members and their rates.</p>
+              </div>
+              <button class="btn btn--primary" style="background: #f2f6f8; color: #333333; border-color: #f2f6f8; height: 40px; padding: 0 16px; font-size: 13px; font-weight: 500;" onclick="addMember()">
+                <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; margin-right: 8px;"><line x1="12" y1="5" x2="12" y2="19" stroke-width="2"/><line x1="5" y1="12" x2="19" y2="12" stroke-width="2"/></svg>
+                Invite member
+              </button>
+            </div>
+
+            <div class="card" style="background: #ffffff; border: 1px solid #e4eaee; border-radius: 8px; box-shadow: 0 1px 2px rgba(38, 50, 56, 0.05);">
+              <div style="overflow-x: auto;">
+                <table class="table team-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+                  <thead style="background-color: #ffffff !important;">
+                    <tr style="border-bottom: 1px solid #e4eaee;">
+                      <th style="background-color: #ffffff !important; width: 48px; padding: 12px 16px; text-align: center; font-weight: 400; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; "></th>
+                      <th style="background-color: #ffffff !important; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Member</th>
+                      <th style="background-color: #ffffff !important; width: 160px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Role</th>
+                      <th style="background-color: #ffffff !important; width: 160px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Group</th>
+                      <th style="background-color: #ffffff !important; width: 220px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Email</th>
+                      <th style="background-color: #ffffff !important; width: 110px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Status</th>
+                      <th style="background-color: #ffffff !important; width: 130px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Hourly rate</th>
+                      <th style="background-color: #ffffff !important;" style="width: 48px; padding: 12px 16px; text-align: center; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; >Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody id="team-list">
+                    <tr style="border-bottom: 1px solid #e4eaee; background: #ffffff;">
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <input type="checkbox" class="member-checkbox" data-member-id="1" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                          <div class="avatar" style="width: 32px; height: 32px; border-radius: 50%; background: #e4eaee; color: #333333; display: inline-flex; align-items: center; justify-content: center; font-weight: 500; font-size: 12px;">AR</div>
+                          <strong style="font-weight: 500; color: #333333; font-size: 13px;">Alex Rivera</strong>
+                        </div>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="chip chip--solid" style="background: #03a9f4; color: #ffffff; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 500; display: inline-flex; align-items: center; height: 24px;">Admin</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Admins</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #666666; font-size: 13px;">alex@example.com</td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="badge badge--success" style="background: #e9f4db; color: #5f8a2c; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Active</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #333333; font-size: 13px; font-weight: 500;" id="tm-1-rate">$85</td>
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <button class="btn btn--ghost btn--sm actions-menu-btn" data-member-id="1" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                        </button>
+                      </td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #e4eaee; background: #ffffff;">
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <input type="checkbox" class="member-checkbox" data-member-id="2" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                          <div class="avatar" style="width: 32px; height: 32px; border-radius: 50%; background: #e4eaee; color: #333333; display: inline-flex; align-items: center; justify-content: center; font-weight: 500; font-size: 12px;">SC</div>
+                          <strong style="font-weight: 500; color: #333333; font-size: 13px;">Sam Chen</strong>
+                        </div>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Member</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Managers</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #666666; font-size: 13px;">sam@example.com</td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="badge badge--success" style="background: #e9f4db; color: #5f8a2c; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Active</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #333333; font-size: 13px; font-weight: 500;" id="tm-2-rate">$70</td>
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <button class="btn btn--ghost btn--sm actions-menu-btn" data-member-id="2" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                        </button>
+                      </td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #e4eaee; background: #ffffff;">
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <input type="checkbox" class="member-checkbox" data-member-id="3" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                          <div class="avatar" style="width: 32px; height: 32px; border-radius: 50%; background: #e4eaee; color: #333333; display: inline-flex; align-items: center; justify-content: center; font-weight: 500; font-size: 12px;">JL</div>
+                          <strong style="font-weight: 500; color: #333333; font-size: 13px;">Jordan Lee</strong>
+                        </div>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Member</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Managers</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #666666; font-size: 13px;">jordan@example.com</td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="badge badge--warning" style="background: #fff8e1; color: #b26a00; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Away</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #333333; font-size: 13px; font-weight: 500;" id="tm-3-rate">$65</td>
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <button class="btn btn--ghost btn--sm actions-menu-btn" data-member-id="3" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                        </button>
+                      </td>
+                    </tr>
+                    <tr style="background: #ffffff;">
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <input type="checkbox" class="member-checkbox" data-member-id="4" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <div style="display: flex; align-items: center; gap: 12px;">
+                          <div class="avatar" style="width: 32px; height: 32px; border-radius: 50%; background: #e4eaee; color: #333333; display: inline-flex; align-items: center; justify-content: center; font-weight: 500; font-size: 12px;">TK</div>
+                          <strong style="font-weight: 500; color: #333333; font-size: 13px;">Taylor Kim</strong>
+                        </div>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Member</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Managers</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #666666; font-size: 13px;">taylor@example.com</td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="badge badge--success" style="background: #e9f4db; color: #5f8a2c; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Active</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #333333; font-size: 13px; font-weight: 500;" id="tm-4-rate">$75</td>
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <button class="btn btn--ghost btn--sm actions-menu-btn" data-member-id="4" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                        </button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Groups Tab Content -->
+          <div class="tab-content" id="groups-tab" style="display: none;">
+            <div class="page__header" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+              <div>
+                <h1 class="page__title" style="font-size: 24px; font-weight: 400; color: #333333; margin: 0; letter-spacing: -0.02em;">Groups</h1>
+                <p class="page__subtitle" style="font-size: 13px; color: #999999; margin: 4px 0 0 0;">Organize team members into groups.</p>
+              </div>
+              <button class="btn btn--primary" style="background: #f2f6f8; color: #333333; border-color: #f2f6f8; height: 40px; padding: 0 16px; font-size: 13px; font-weight: 500;" onclick="addGroup()">
+                <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; margin-right: 8px;"><line x1="12" y1="5" x2="12" y2="19" stroke-width="2"/><line x1="5" y1="12" x2="19" y2="12" stroke-width="2"/></svg>
+                Add group
+              </button>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem;">
+              <!-- Group Card 1 -->
+              <div class="card" style="background: #ffffff; border: 1px solid #e4eaee; border-radius: 8px; box-shadow: 0 1px 2px rgba(38, 50, 56, 0.05);">
+                <div style="padding: 1.25rem; border-bottom: 1px solid #e4eaee;">
+                  <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                      <h3 style="font-size: 16px; font-weight: 500; color: #333333; margin: 0 0 4px 0;">Admins</h3>
+                      <p style="font-size: 13px; color: #999999; margin: 0;">3 members</p>
                     </div>
+                    <button class="btn btn--ghost btn--sm" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                    </button>
                   </div>
-                </td>
-              </tr>
-              <tr>
-                <td><div class="avatar">SC</div></td>
-                <td><strong>Sam Chen</strong></td>
-                <td><span class="chip chip--soft">Member</span></td>
-                <td><span class="chip chip--soft">Managers</span></td>
-                <td>sam@example.com</td>
-                <td><span class="badge badge--success">Active</span></td>
-                <td id="tm-2-rate">$70</td>
-                <td>
-                  <div id="tm-2-view" style="display:inline-flex; gap:0.5rem;">
-                    <button class="btn btn--ghost btn--sm" data-edit-toggle data-edit-target="tm-2"><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
-                    <button class="btn btn--ghost btn--sm" data-delete-row><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                </div>
+                <div style="padding: 1.25rem;">
+                  <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                    <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Alex Rivera</span>
+                    <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Sam Chen</span>
+                    <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Jordan Lee</span>
                   </div>
-                  <div id="tm-2-edit" class="d-none">
-                    <div style="display:flex; gap:0.5rem; align-items:end;">
-                      <input type="text" class="form-control small" value="70" style="width:70px;" />
-                      <button class="btn btn--primary btn--sm" hx-post="/api/team/2/rate" hx-swap="none" hx-on::after-request="document.getElementById('tm-2-view').classList.remove('d-none'); document.getElementById('tm-2-edit').classList.add('d-none'); document.getElementById('tm-2-rate').textContent='$'+this.previousElementSibling.value; toast('Rate updated');">Save</button>
-                      <button class="btn btn--ghost btn--sm" data-edit-cancel data-edit-target="tm-2">Cancel</button>
+                </div>
+                <div style="padding: 0 1.25rem 1.25rem; border-top: 1px solid #e4eaee;">
+                  <button class="btn btn--ghost btn--sm" style="width: 100%; justify-content: flex-start; color: #03a9f4; background: #e1f5fd; border-color: #bdeafe;">+ Add members</button>
+                </div>
+              </div>
+
+              <!-- Group Card 2 -->
+              <div class="card" style="background: #ffffff; border: 1px solid #e4eaee; border-radius: 8px; box-shadow: 0 1px 2px rgba(38, 50, 56, 0.05);">
+                <div style="padding: 1.25rem; border-bottom: 1px solid #e4eaee;">
+                  <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                      <h3 style="font-size: 16px; font-weight: 500; color: #333333; margin: 0 0 4px 0;">Managers</h3>
+                      <p style="font-size: 13px; color: #999999; margin: 0;">3 members</p>
                     </div>
+                    <button class="btn btn--ghost btn--sm" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                    </button>
                   </div>
-                </td>
-              </tr>
-              <tr>
-                <td><div class="avatar">JL</div></td>
-                <td><strong>Jordan Lee</strong></td>
-                <td><span class="chip chip--soft">Member</span></td>
-                <td><span class="chip chip--soft">Managers</span></td>
-                <td>jordan@example.com</td>
-                <td><span class="badge badge--warning">Away</span></td>
-                <td id="tm-3-rate">$65</td>
-                <td>
-                  <div id="tm-3-view" style="display:inline-flex; gap:0.5rem;">
-                    <button class="btn btn--ghost btn--sm" data-edit-toggle data-edit-target="tm-3"><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
-                    <button class="btn btn--ghost btn--sm" data-delete-row><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                </div>
+                <div style="padding: 1.25rem;">
+                  <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
+                    <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Sam Chen</span>
+                    <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Jordan Lee</span>
+                    <span class="chip chip--soft" style="background: #e1f5fd; color: #03a9f4; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Taylor Kim</span>
                   </div>
-                  <div id="tm-3-edit" class="d-none">
-                    <div style="display:flex; gap:0.5rem; align-items:end;">
-                      <input type="text" class="form-control small" value="65" style="width:70px;" />
-                      <button class="btn btn--primary btn--sm" hx-post="/api/team/3/rate" hx-swap="none" hx-on::after-request="document.getElementById('tm-3-view').classList.remove('d-none'); document.getElementById('tm-3-edit').classList.add('d-none'); document.getElementById('tm-3-rate').textContent='$'+this.previousElementSibling.value; toast('Rate updated');">Save</button>
-                      <button class="btn btn--ghost btn--sm" data-edit-cancel data-edit-target="tm-3">Cancel</button>
+                </div>
+                <div style="padding: 0 1.25rem 1.25rem; border-top: 1px solid #e4eaee;">
+                  <button class="btn btn--ghost btn--sm" style="width: 100%; justify-content: flex-start; color: #03a9f4; background: #e1f5fd; border-color: #bdeafe;">+ Add members</button>
+                </div>
+              </div>
+
+              <!-- Group Card 3 -->
+              <div class="card" style="background: #ffffff; border: 1px solid #e4eaee; border-radius: 8px; box-shadow: 0 1px 2px rgba(38, 50, 56, 0.05);">
+                <div style="padding: 1.25rem; border-bottom: 1px solid #e4eaee;">
+                  <div style="display: flex; align-items: center; justify-content: space-between;">
+                    <div>
+                      <h3 style="font-size: 16px; font-weight: 500; color: #333333; margin: 0 0 4px 0;">Developers</h3>
+                      <p style="font-size: 13px; color: #999999; margin: 0;">0 members</p>
                     </div>
+                    <button class="btn btn--ghost btn--sm" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                    </button>
                   </div>
-                </td>
-              </tr>
-              <tr>
-                <td><div class="avatar">TK</div></td>
-                <td><strong>Taylor Kim</strong></td>
-                <td><span class="chip chip--soft">Member</span></td>
-                <td><span class="chip chip--soft">Managers</span></td>
-                <td>taylor@example.com</td>
-                <td><span class="badge badge--success">Active</span></td>
-                <td id="tm-4-rate">$75</td>
-                <td>
-                  <div id="tm-4-view" style="display:inline-flex; gap:0.5rem;">
-                    <button class="btn btn--ghost btn--sm" data-edit-toggle data-edit-target="tm-4"><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
-                    <button class="btn btn--ghost btn--sm" data-delete-row><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
-                  </div>
-                  <div id="tm-4-edit" class="d-none">
-                    <div style="display:flex; gap:0.5rem; align-items:end;">
-                      <input type="text" class="form-control small" value="75" style="width:70px;" />
-                      <button class="btn btn--primary btn--sm" hx-post="/api/team/4/rate" hx-swap="none" hx-on::after-request="document.getElementById('tm-4-view').classList.remove('d-none'); document.getElementById('tm-4-edit').classList.add('d-none'); document.getElementById('tm-4-rate').textContent='$'+this.previousElementSibling.value; toast('Rate updated');">Save</button>
-                      <button class="btn btn--ghost btn--sm" data-edit-cancel data-edit-target="tm-4">Cancel</button>
-                    </div>
-                  </div>
-                </td>
-              </tr>
-            </tbody>
-          </table>
+                </div>
+                <div style="padding: 1.25rem;">
+                  <p style="font-size: 13px; color: #999999; margin: 0;">No members in this group yet.</p>
+                </div>
+                <div style="padding: 0 1.25rem 1.25rem; border-top: 1px solid #e4eaee;">
+                  <button class="btn btn--ghost btn--sm" style="width: 100%; justify-content: flex-start; color: #03a9f4; background: #e1f5fd; border-color: #bdeafe;">+ Add members</button>
+                </div>
+              </div>
+
+              <!-- Add Group Card -->
+              <div class="card" style="background: #ffffff; border: 1px dashed #c6d2d9; border-radius: 8px; box-shadow: 0 1px 2px rgba(38, 50, 56, 0.05);">
+                <div style="padding: 2rem; text-align: center; background: #fafbfc; border-radius: 8px;">
+                  <svg viewBox="0 0 24 24" style="width: 48px; height: 48px; fill: none; stroke: #999999; stroke-width: 1.5; margin-bottom: 0.75rem;"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/></svg>
+                  <h3 style="font-size: 16px; font-weight: 500; color: #333333; margin: 0 0 0.5rem 0;">Create new group</h3>
+                  <p style="font-size: 13px; color: #999999; margin: 0 0 1rem 0;">Organize team members into groups for easier management.</p>
+                  <button class="btn btn--primary" style="background: #f2f6f8; color: #333333; border-color: #f2f6f8; height: 40px; padding: 0 24px; font-size: 13px; font-weight: 500;" onclick="addGroup()">Create group</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reminders Tab Content -->
+          <div class="tab-content" id="reminders-tab" style="display: none;">
+            <div class="page__header" style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+              <div>
+                <h1 class="page__title" style="font-size: 24px; font-weight: 400; color: #333333; margin: 0; letter-spacing: -0.02em;">Reminders</h1>
+                <p class="page__subtitle" style="font-size: 13px; color: #999999; margin: 4px 0 0 0;">Set up automatic reminders for your team.</p>
+              </div>
+              <button class="btn btn--primary" style="background: #f2f6f8; color: #333333; border-color: #f2f6f8; height: 40px; padding: 0 16px; font-size: 13px; font-weight: 500;" onclick="addReminder()">
+                <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; margin-right: 8px;"><line x1="12" y1="5" x2="12" y2="19" stroke-width="2"/><line x1="5" y1="12" x2="19" y2="12" stroke-width="2"/></svg>
+                Add reminder
+              </button>
+            </div>
+
+            <div class="card" style="background: #ffffff; border: 1px solid #e4eaee; border-radius: 8px; box-shadow: 0 1px 2px rgba(38, 50, 56, 0.05);">
+              <div style="overflow-x: auto;">
+                <table class="table team-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+                  <thead style="background-color: #ffffff !important;">
+                    <tr style="border-bottom: 1px solid #e4eaee;">
+                      <th style="background-color: #ffffff !important;" style="width: 48px; padding: 12px 16px; text-align: center; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; "></th>
+                      <th style="background-color: #ffffff !important;" style="padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Name</th>
+                      <th style="background-color: #ffffff !important;" style="width: 180px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Schedule</th>
+                      <th style="background-color: #ffffff !important;" style="width: 160px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Recipients</th>
+                      <th style="background-color: #ffffff !important;" style="width: 110px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Status</th>
+                      <th style="background-color: #ffffff !important;" style="width: 48px; padding: 12px 16px; text-align: center; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; ">Actions</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr style="border-bottom: 1px solid #e4eaee; background: #ffffff;">
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <input type="checkbox" class="reminder-checkbox" data-reminder-id="1" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <strong style="font-weight: 500; color: #333333; font-size: 13px;">Daily timesheet reminder</strong>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #666666; font-size: 13px;">Every weekday at 5:00 PM</td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #666666; font-size: 13px;">All team members</td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="badge badge--success" style="background: #e9f4db; color: #5f8a2c; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Active</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <button class="btn btn--ghost btn--sm actions-menu-btn" data-reminder-id="1" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                        </button>
+                      </td>
+                    </tr>
+                    <tr style="background: #ffffff;">
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <input type="checkbox" class="reminder-checkbox" data-reminder-id="2" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <strong style="font-weight: 500; color: #333333; font-size: 13px;">Weekly timesheet approval</strong>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #666666; font-size: 13px;">Every Monday at 9:00 AM</td>
+                      <td style="padding: 12px 16px; vertical-align: middle; color: #666666; font-size: 13px;">Admins group</td>
+                      <td style="padding: 12px 16px; vertical-align: middle;">
+                        <span class="badge badge--success" style="background: #e9f4db; color: #5f8a2c; padding: 4px 10px; border-radius: 4px; font-size: 11px; font-weight: 400; display: inline-flex; align-items: center; height: 24px;">Active</span>
+                      </td>
+                      <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                        <button class="btn btn--ghost btn--sm actions-menu-btn" data-reminder-id="2" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                          <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                        </button>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
   </div>
 
+  <!-- Actions Popup Menu -->
+  <div id="actions-popup" class="actions-popup" style="display: none; position: fixed; z-index: 1000; background: #ffffff; border: 1px solid #e4eaee; border-radius: 8px; box-shadow: 0 8px 24px rgba(38, 50, 56, 0.18); min-width: 200px; padding: 0.5rem;">
+    <div class="actions-menu-item" data-action="edit" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; color: #333333; font-size: 13px; cursor: pointer; border-radius: 4px; transition: background 0.15s ease;">
+      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+      <span>Edit</span>
+    </div>
+    <div class="actions-menu-item" data-action="duplicate" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; color: #333333; font-size: 13px; cursor: pointer; border-radius: 4px; transition: background 0.15s ease;">
+      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+      <span>Duplicate</span>
+    </div>
+    <div class="actions-menu-item" data-action="deactivate" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; color: #eb5757; font-size: 13px; cursor: pointer; border-radius: 4px; transition: background 0.15s ease;">
+      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+      <span>Deactivate</span>
+    </div>
+    <div class="actions-menu-item" data-action="delete" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; color: #eb5757; font-size: 13px; cursor: pointer; border-radius: 4px; transition: background 0.15s ease;">
+      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+      <span>Delete</span>
+    </div>
   </div>
 
   <script src="assets/js/app.js"></script>
   <script>
-    function addMember(){
-      const name=prompt('Member name:');
-      if(!name) return;
+    // Tab switching
+    document.querySelectorAll('.team-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.team-tab-btn').forEach(b => {
+          b.classList.remove('active');
+          b.style.color = '#999999';
+          b.style.borderBottomColor = 'transparent';
+        });
+        btn.classList.add('active');
+        btn.style.color = '#03a9f4';
+        btn.style.borderBottomColor = '#03a9f4';
+
+        document.querySelectorAll('.tab-content').forEach(c => c.style.display = 'none');
+        document.getElementById(btn.dataset.tab + '-tab').style.display = 'block';
+      });
+    });
+
+    // Select all checkbox
+    const selectAllCheckbox = document.querySelector('#select-all-members');
+    if (selectAllCheckbox) {
+      selectAllCheckbox.addEventListener('change', (e) => {
+        document.querySelectorAll('.member-checkbox').forEach(cb => cb.checked = e.target.checked);
+      });
+    }
+
+    // Actions menu
+    let currentActionsBtn = null;
+    const actionsPopup = document.getElementById('actions-popup');
+    const actionsMenuItems = document.querySelectorAll('.actions-menu-item');
+
+    document.querySelectorAll('.actions-menu-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        currentActionsBtn = btn;
+        const rect = btn.getBoundingClientRect();
+        actionsPopup.style.left = rect.left + 'px';
+        actionsPopup.style.top = (rect.bottom + 4) + 'px';
+        actionsPopup.style.display = 'block';
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!actionsPopup.contains(e.target) && !e.target.closest('.actions-menu-btn')) {
+        actionsPopup.style.display = 'none';
+      }
+    });
+
+    actionsMenuItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const action = item.dataset.action;
+        const memberId = currentActionsBtn?.dataset.memberId;
+        const reminderId = currentActionsBtn?.dataset.reminderId;
+        console.log(`Action: ${action}, Member: ${memberId}, Reminder: ${reminderId}`);
+        toast(`${action} ${memberId || reminderId}`);
+        actionsPopup.style.display = 'none';
+      });
+      item.addEventListener('mouseenter', () => item.style.background = '#f2f6f8');
+      item.addEventListener('mouseleave', () => item.style.background = 'transparent');
+    });
+
+    // Select all members
+    const selectAllMembers = document.getElementById('select-all-members');
+    if (selectAllMembers) {
+      selectAllMembers.addEventListener('change', (e) => {
+        document.querySelectorAll('.member-checkbox').forEach(cb => cb.checked = e.target.checked);
+      });
+    }
+
+    function addMember() {
+      const name = prompt('Member name:');
+      if (!name) return;
       toast(`Invited ${name}`);
     }
+
+    function addGroup() {
+      const name = prompt('Group name:');
+      if (!name) return;
+      toast(`Created group ${name}`);
+    }
+
+    function addReminder() {
+      const name = prompt('Reminder name:');
+      if (!name) return;
+      toast(`Created reminder ${name}`);
+    }
+
+    // Select all members checkbox
+    const selectAllMembersCheckbox = document.getElementById('select-all-members');
+    if (selectAllMembersCheckbox) {
+      selectAllMembersCheckbox.addEventListener('change', (e) => {
+        document.querySelectorAll('.member-checkbox').forEach(cb => cb.checked = e.target.checked);
+      });
+    }
+
+    // Select all reminders checkbox
+    const selectAllRemindersCheckbox = document.getElementById('select-all-reminders');
+    if (selectAllRemindersCheckbox) {
+      selectAllRemindersCheckbox.addEventListener('change', (e) => {
+        document.querySelectorAll('.reminder-checkbox').forEach(cb => cb.checked = e.target.checked);
+      });
+    }
   </script>
+<script>
 
+    // Force table header background to white after CSS loads
+    setTimeout(() => {
+        document.querySelectorAll('.team-page .table thead th, .team-page .table th').forEach(th => {
+            th.style.background = '#ffffff';
+            th.style.backgroundColor = '#ffffff';
+        });
+    }, 0);
 
-
+</script>
 </body>
 </html>

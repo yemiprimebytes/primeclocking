@@ -4,13 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Scheduling — Clockify</title>
-  <link rel="stylesheet" href="assets/css/design-system.css?v=4" />
+  <link rel="stylesheet" href="assets/css/design-system.css?v=14" />
   <script src="https://unpkg.com/htmx.org@2.0.0"></script>
+
+  <style>
+    /* Force white table backgrounds with maximum specificity */
+    html body .team-page .table thead th,
+    html body .team-page .table thead tr th,
+    html body .team-page .table tbody tr td,
+    html body .team-page .table tbody tr th,
+    html body .team-page table.team-table thead th,
+    html body .team-page table.team-table th,
+    html body .team-page table.team-table tbody td {
+      background: #ffffff !important;
+      background-color: #ffffff !important;
+    }
+  </style>
 </head>
 <body>
   <div id="toast-container" class="toast-container"></div>
 
-  <div class="app">
+  <div class="app scheduling-page team-page">
     <aside class="sidebar">
     <div class="sidebar__brand">
       <a href="dashboard.html" aria-label="Clockify">
@@ -74,9 +88,9 @@
 
       <div class="card">
         <div class="card__body" style="padding:0;">
-          <table class="table">
-            <thead>
-              <tr><th>Member</th><th style="width:140px;">Shift</th><th style="width:120px;">Date</th><th style="width:120px;">Start</th><th style="width:120px;">End</th><th style="width:110px;">Status</th><th style="width:140px;">Actions</th></tr>
+          <table class="table team-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+            <thead style="background-color: #ffffff !important;">
+              <tr><th style="background-color: #ffffff !important;">Member</th><th style="background-color: #ffffff !important; width:140px;">Shift</th><th style="background-color: #ffffff !important; width:120px;">Date</th><th style="background-color: #ffffff !important; width:120px;">Start</th><th style="background-color: #ffffff !important; width:120px;">End</th><th style="background-color: #ffffff !important; width:110px;">Status</th><th style="background-color: #ffffff !important; width:140px;">Actions</th></tr>
             </thead>
             <tbody id="schedule-list">
               <tr>

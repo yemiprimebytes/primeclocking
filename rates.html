@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Rates — Clockify</title>
-  <link rel="stylesheet" href="assets/css/design-system.css?v=4" />
+  <link rel="stylesheet" href="assets/css/design-system.css?v=14" />
   <script src="https://unpkg.com/htmx.org@2.0.0"></script>
 </head>
 <body>
   <div id="toast-container" class="toast-container"></div>
 
-  <div class="app">
+  <div class="app rates-page">
     <aside class="sidebar">
     <div class="sidebar__brand">
       <a href="dashboard.html" aria-label="Clockify">
@@ -74,9 +74,9 @@
 
       <div class="card">
         <div class="card__body" style="padding:0;">
-          <table class="table table--labels">
-            <thead>
-              <tr><th>Project</th><th style="width:130px;">Client</th><th style="width:130px;">Hourly rate</th><th style="width:110px;">Billable</th><th style="width:140px;">Actions</th></tr>
+          <table class="table table--labels team-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+            <thead style="background-color: #ffffff !important;">
+              <tr><th style="background-color: #ffffff !important;">Project</th><th style="background-color: #ffffff !important; width:130px;">Client</th><th style="background-color: #ffffff !important; width:130px;">Hourly rate</th><th style="background-color: #ffffff !important; width:110px;">Billable</th><th style="background-color: #ffffff !important; width:140px;">Actions</th></tr>
             </thead>
             <tbody id="rates-list">
               <tr>

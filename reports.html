@@ -4,13 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Reports — Clockify</title>
-  <link rel="stylesheet" href="assets/css/design-system.css?v=3" />
+  <link rel="stylesheet" href="assets/css/design-system.css?v=14" />
   <script src="https://unpkg.com/htmx.org@2.0.0"></script>
+
+  <style>
+    /* Force white table backgrounds with maximum specificity */
+    html body .team-page .table thead th,
+    html body .team-page .table thead tr th,
+    html body .team-page .table tbody tr td,
+    html body .team-page .table tbody tr th,
+    html body .team-page table.team-table thead th,
+    html body .team-page table.team-table th,
+    html body .team-page table.team-table tbody td {
+      background: #ffffff !important;
+      background-color: #ffffff !important;
+    }
+  </style>
 </head>
 <body>
   <div id="toast-container" class="toast-container"></div>
 
-  <div class="app reports-page">
+  <div class="app reports-page team-page">
     <aside class="sidebar">
     <div class="sidebar__brand">
       <a href="dashboard.html" aria-label="Clockify">
@@ -138,9 +152,9 @@
           <div style="font-size:var(--font-size-xs); color:var(--clr-text-muted);">Last 30 days &middot; All members</div>
         </div>
         <div class="card__body" style="padding:0;">
-          <table class="table">
-            <thead>
-              <tr><th>Project</th><th style="width:120px;">Client</th><th style="width:120px;">Entries</th><th style="width:130px;">Time tracked</th><th style="width:120px;">Billable</th><th style="width:130px;">Amount</th><th style="width:140px;">Actions</th></tr>
+          <table class="table team-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+            <thead style="background-color: #ffffff !important;">
+              <tr><th style="background-color: #ffffff !important;">Project</th><th style="background-color: #ffffff !important; width:120px;">Client</th><th style="background-color: #ffffff !important; width:120px;">Entries</th><th style="background-color: #ffffff !important; width:130px;">Time tracked</th><th style="background-color: #ffffff !important; width:120px;">Billable</th><th style="background-color: #ffffff !important; width:130px;">Amount</th><th style="background-color: #ffffff !important; width:140px;">Actions</th></tr>
             </thead>
             <tbody id="reports-list">
               <tr>

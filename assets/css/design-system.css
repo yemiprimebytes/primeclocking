@@ -145,7 +145,7 @@
   
   /* Dashboard page specific styles */
   .dashboard-page .table th {
-    background: var(--clr-bg-hover);
+    background: #ffffff !important;
   }
   .dashboard-page .btn--primary {
     background: var(--clr-btn-team-primary);
@@ -199,9 +199,10 @@
   .approval-page .table tbody td {
     background: var(--clr-bg-surface);
   }
-  .approval-page .table tbody tr:nth_child(even) td {
+  .approval-page .table tbody tr:nth-child(even) td {
     background: var(--clr-bg-hover);
   }
+  
   --clr-shadow-hover: 0 8px 24px rgba(38, 50, 56, 0.12);
   --clr-focus: var(--clr-primary);
 
@@ -624,7 +625,32 @@ button, input, select, textarea {
   font-weight: var(--font-weight-normal);
   color: var(--clr-text-muted);
   font-size: var(--font-size-sm);
-  background: var(--clr-bg-hover);
+  background: #ffffff !important;
+}
+
+/* Team page - override table header background */
+.team-page .table thead th {
+  background: #ffffff !important;
+}
+.team-page .table th {
+  background: #ffffff !important;
+}
+
+/* Override table th background for team-page */
+html body .team-page .table thead th,
+html body .team-page .table th {
+  background: #ffffff !important;
+}
+
+/* Team page - override table header background */
+.team-table thead th {
+  background: #ffffff !important;
+}
+.team-table th {
+  background: #ffffff !important;
+}
+.team-table tbody td {
+  background: #ffffff !important;
 }
 .table tbody td {
   background: var(--clr-bg-active);
@@ -635,7 +661,7 @@ button, input, select, textarea {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--clr-text-muted);
-  background: var(--clr-bg-hover);
+  background: #ffffff !important;
 }
 
 /* Badges / chips */
@@ -1240,6 +1266,60 @@ input[type="checkbox"], input[type="radio"] {
 ::-webkit-scrollbar-thumb { background: var(--blue-gray-4); border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--blue-gray-6); }
 
+/* Team page table - force white header and rows */
+.team-page .table {
+  background: #ffffff !important;
+}
+.team-page .table thead th {
+  background: #ffffff !important;
+}
+.team-page .table thead tr {
+  background: #ffffff !important;
+}
+.team-page .table th {
+  background: #ffffff !important;
+}
+.team-page .table tbody td {
+  background: #ffffff !important;
+}
+.team-page .table tbody tr:nth-child(even) td {
+  background: #ffffff !important;
+}
+.team-page .table tbody tr:hover td {
+  background: var(--blue-gray-1) !important;
+}
+
+/* Team page table - force white background on HEADERS only */
+.team-page .table thead,
+.team-page .table thead tr,
+.team-page .table thead th,
+.team-page .table th {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+/* Override base table th rule */
+.table th {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+.team-page .table th,
+.team-page .table thead th {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+/* Table body rows - alternate white / #f2f6f8 */
+.team-page .table tbody td {
+  background: var(--clr-bg-surface) !important;
+}
+.team-page .table tbody tr:nth-child(even) td {
+  background: var(--clr-bg-hover) !important;
+}
+.team-page .table tbody tr:hover td {
+  background: var(--blue-gray-2) !important;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .cal-sidebar { width: 100%; }
@@ -1252,3 +1332,82 @@ input[type="checkbox"], input[type="radio"] {
   .header { padding: 0 1rem; }
   .page__title { font-size: var(--font-size-xl); }
 }
+
+
+
+/* ULTRA-SPECIFIC RULES - Force white table backgrounds */
+html body .team-page .table thead th,
+html body .team-page .table thead tr th,
+html body .team-page .table tbody tr td,
+html body .team-page .table tbody tr th,
+html body .team-page table.team-table thead th,
+html body .team-page table.team-table th,
+html body .team-page table.team-table tbody td {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+/* Override any remaining rules - headers only */
+.team-page .table thead th,
+.team-page .table th {
+  background: #ffffff !important;
+  background-color: #ffffff !important;
+}
+
+/* Table body rows - alternate white / #f2f6f8 */
+.team-page .table tbody td {
+  background: var(--clr-bg-surface) !important;
+}
+.team-page .table tbody tr:nth-child(even) td {
+  background: var(--clr-bg-hover) !important;
+}
+.team-page .table tbody tr:hover td {
+  background: var(--blue-gray-2) !important;
+}
+
+
+
+/* MAXIMUM SPECIFICITY - Force white table backgrounds on HEADERS only */
+html body div.app.team-page table.table.team-table thead th,
+html body div.app.team-page table.table.team-table thead tr th,
+html body div.app.team-page table.table.team-table tbody tr th,
+html body div.app.team-page table.table thead th,
+html body div.app.team-page table th,
+html body div.app.approval-page table thead th,
+html body div.app.auto-tracker-page table thead th,
+html body div.app.dashboard-page table thead th,
+html body div.app.expenses-page table thead th,
+html body div.app.invoicing-page table thead th,
+html body div.app.location-page table thead th,
+html body div.app.reports-page table thead th,
+html body div.app.scheduling-page table thead th,
+html body div.app.time-off-page table thead th,
+html body div.app.timer-page table thead th,
+html body div.app.timesheet-page table thead th {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+}
+
+html body div.app.team-page table thead tr,
+html body div.app.team-page table thead {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+}
+
+/* Override base table th rule - use background-color explicitly */
+.table th {
+  background-color: #ffffff !important;
+  background: #ffffff !important;
+}
+
+/* Table body rows - alternate white / #f2f6f8 */
+.team-page .table tbody td {
+  background: var(--clr-bg-surface) !important;
+}
+.team-page .table tbody tr:nth-child(even) td {
+  background: var(--clr-bg-hover) !important;
+}
+.team-page .table tbody tr:hover td {
+  background: var(--blue-gray-2) !important;
+}
+

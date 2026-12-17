@@ -4,13 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Auto tracker — Clockify</title>
-  <link rel="stylesheet" href="assets/css/design-system.css?v=3" />
+  <link rel="stylesheet" href="assets/css/design-system.css?v=14" />
   <script src="https://unpkg.com/htmx.org@2.0.0"></script>
+
+  <style>
+    /* Force white table backgrounds with maximum specificity */
+    html body .team-page .table thead th,
+    html body .team-page .table thead tr th,
+    html body .team-page .table tbody tr td,
+    html body .team-page .table tbody tr th,
+    html body .team-page table.team-table thead th,
+    html body .team-page table.team-table th,
+    html body .team-page table.team-table tbody td {
+      background: #ffffff !important;
+      background-color: #ffffff !important;
+    }
+  </style>
 </head>
 <body>
   <div id="toast-container" class="toast-container"></div>
 
-  <div class="app auto-tracker-page">
+  <div class="app auto-tracker-page team-page">
     <aside class="sidebar">
     <div class="sidebar__brand">
       <a href="dashboard.html" aria-label="Clockify">
@@ -80,13 +94,13 @@
           <div style="font-size:var(--font-size-xs); color:var(--clr-text-muted);">Review and convert to time entries.</div>
         </div>
         <div class="card__body" style="padding:0;">
-          <table class="table">
-            <thead>
-              <tr><th>Time</th><th style="width:170px;">App / Website</th><th style="width:170px;">Title</th><th style="width:130px;">Duration</th><th style="width:150px;">Actions</th></tr>
+          <table class="table team-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+            <thead style="background-color: #ffffff !important;">
+              <tr><th style="background-color: #ffffff !important;">Time</th><th style="background-color: #ffffff !important; width:170px;">App / Website</th><th style="background-color: #ffffff !important; width:170px;">Title</th><th style="background-color: #ffffff !important; width:130px;">Duration</th><th style="background-color: #ffffff !important; width:150px;">Actions</th></tr>
             </thead>
             <tbody id="at-list">
               <tr>
-                <td style="color:var(--clr-text-secondary); font-size:var(--font-size-sm);">10:00 &ndash; 10:45</td>
+                <td style="background-color: #ffffff !important; color:var(--clr-text-secondary); font-size:var(--font-size-sm);">10:00 &ndash; 10:45</td>
                 <td>Figma</td>
                 <td>Website Redesign &mdash; Homepage</td>
                 <td>45m</td>
@@ -107,7 +121,7 @@
                 </td>
               </tr>
               <tr>
-                <td style="color:var(--clr-text-secondary); font-size:var(--font-size-sm);">10:45 &ndash; 11:15</td>
+                <td style="background-color: #ffffff !important; color:var(--clr-text-secondary); font-size:var(--font-size-sm);">10:45 &ndash; 11:15</td>
                 <td>Slack</td>
                 <td>Acme Corp &mdash; #general</td>
                 <td>30m</td>
@@ -128,7 +142,7 @@
                 </td>
               </tr>
               <tr>
-                <td style="color:var(--clr-text-secondary); font-size:var(--font-size-sm);">11:15 &ndash; 12:00</td>
+                <td style="background-color: #ffffff !important; color:var(--clr-text-secondary); font-size:var(--font-size-sm);">11:15 &ndash; 12:00</td>
                 <td>Google Chrome</td>
                 <td>Clockify &mdash; Reports</td>
                 <td>45m</td>

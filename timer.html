@@ -4,13 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Timer — Clockify</title>
-  <link rel="stylesheet" href="assets/css/design-system.css?v=8" />
+  <link rel="stylesheet" href="assets/css/design-system.css?v=14" />
   <script src="https://unpkg.com/htmx.org@2.0.0"></script>
+
+  <style>
+    /* Force white table backgrounds with maximum specificity */
+    html body .team-page .table thead th,
+    html body .team-page .table thead tr th,
+    html body .team-page .table tbody tr td,
+    html body .team-page .table tbody tr th,
+    html body .team-page table.team-table thead th,
+    html body .team-page table.team-table th,
+    html body .team-page table.team-table tbody td {
+      background: #ffffff !important;
+      background-color: #ffffff !important;
+    }
+  </style>
 </head>
 <body>
   <div id="toast-container" class="toast-container"></div>
 
-  <div class="app timer-page">
+  <div class="app timer-page team-page">
     <aside class="sidebar">
     <div class="sidebar__brand">
       <a href="dashboard.html" aria-label="Clockify">
@@ -117,14 +131,14 @@
       <div class="card" style="max-width:720px; margin-top:1rem;" data-init-list>
         <div class="card__header"><span class="card__title">Recent entries</span></div>
         <div class="card__body" style="padding:0;">
-          <table class="table">
-            <thead>
-              <tr><th style="width:48px;"></th><th style="width:215px;">Project</th><th>Description</th><th style="width:120px;">Date</th><th style="width:100px;">Duration</th><th style="width:120px;">Actions</th></tr>
+          <table class="table team-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+            <thead style="background-color: #ffffff !important;">
+              <tr><th style="background-color: #ffffff !important; width:48px;"></th><th style="background-color: #ffffff !important; width:215px;">Project</th><th style="background-color: #ffffff !important;">Description</th><th style="background-color: #ffffff !important; width:120px;">Date</th><th style="background-color: #ffffff !important; width:100px;">Duration</th><th style="background-color: #ffffff !important; width:120px;">Actions</th></tr>
             </thead>
             <tbody id="timer-recent-list">
               <tr>
                 <td><span class="timeline__color-dot" style="background:var(--clr-project-blue);"></span></td>
-                <td style="white-space:nowrap;"><strong>Website Redesign</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Acme Corp</span></td>
+                <td style="background-color: #ffffff !important; white-space:nowrap;"><strong>Website Redesign</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Acme Corp</span></td>
                 <td>Homepage wireframes</td>
                 <td>2026-12-14</td>
                 <td>2h 30m</td>
@@ -135,7 +149,7 @@
               </tr>
               <tr>
                 <td><span class="timeline__color-dot" style="background:var(--clr-project-pink);"></span></td>
-                <td style="white-space:nowrap;"><strong>Mobile App</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Startup Labs</span></td>
+                <td style="background-color: #ffffff !important; white-space:nowrap;"><strong>Mobile App</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Startup Labs</span></td>
                 <td>API integration</td>
                 <td>2026-12-14</td>
                 <td>2h 45m</td>
