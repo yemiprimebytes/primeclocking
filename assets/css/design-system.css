@@ -1335,14 +1335,13 @@ input[type="checkbox"], input[type="radio"] {
 
 
 
-/* ULTRA-SPECIFIC RULES - Force white table backgrounds */
+/* ULTRA-SPECIFIC RULES - Force white table headers only */
 html body .team-page .table thead th,
 html body .team-page .table thead tr th,
-html body .team-page .table tbody tr td,
-html body .team-page .table tbody tr th,
+html body .team-page .table thead tr,
+html body .team-page .table thead,
 html body .team-page table.team-table thead th,
-html body .team-page table.team-table th,
-html body .team-page table.team-table tbody td {
+html body .team-page table.team-table th {
   background: #ffffff !important;
   background-color: #ffffff !important;
 }

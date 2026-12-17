@@ -43,6 +43,8 @@
       <a class="sidebar__item" href="invoicing.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="none"  stroke-width="2"/></svg>Invoicing</span></a>
       <div class="sidebar__section-title">Team &amp; planning</div>
       <a class="sidebar__item" href="team.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" fill="none"  stroke-width="2"/><circle cx="9" cy="7" r="4" fill="none"  stroke-width="2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87" fill="none"  stroke-width="2"/><path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none"  stroke-width="2"/></svg>Team</span></a>
+      <a class="sidebar__item" href="clients.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" fill="none"  stroke-width="2"/><circle cx="9" cy="7" r="4" fill="none"  stroke-width="2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87" fill="none"  stroke-width="2"/><path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none"  stroke-width="2"/></svg>Clients</span></a>
+      <a class="sidebar__item" href="projects.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="none"  stroke-width="2"/><line x1="12" y1="2" x2="12" y2="22"  stroke-width="2"/><line x1="2" y1="7" x2="22" y2="7"  stroke-width="2"/></svg>Projects</span></a>
       <a class="sidebar__item" href="scheduling.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" fill="none"  stroke-width="2"/><line x1="16" y1="2" x2="16" y2="6"  stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6"  stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10"  stroke-width="2"/></svg>Scheduling</span></a>
       <a class="sidebar__item" href="time-off.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="none"  stroke-width="2"/></svg>Time off</span></a>
       <div class="sidebar__section-title">Rates &amp; expenses</div>
@@ -93,108 +95,82 @@
         <div class="card__body" style="padding:0;">
           <table class="table team-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
             <thead style="background-color: #ffffff !important;">
-              <tr>
-                <th style="background-color: #ffffff !important; background: #f2f6f8 !important; width:48px;"></th>
-                <th style="background-color: #ffffff !important;">Project / Task</th>
-                <th style="background-color: #ffffff !important; background: #f2f6f8 !important; width:130px;">Date</th>
-                <th style="background-color: #ffffff !important; background: #f2f6f8 !important; width:120px;">Start</th>
-                <th style="background-color: #ffffff !important; background: #f2f6f8 !important; width:120px;">End</th>
-                <th style="background-color: #ffffff !important; background: #f2f6f8 !important; width:110px;">Duration</th>
-                <th style="background-color: #ffffff !important; background: #f2f6f8 !important; width:100px;">Billable</th>
-                <th style="background-color: #ffffff !important; background: #f2f6f8 !important; width:150px;">Actions</th>
+              <tr style="border-bottom: 1px solid #e4eaee;">
+                <th style="background-color: #ffffff !important; width: 48px; padding: 12px 16px; text-align: center; font-weight: 400; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">
+                  <input type="checkbox" id="select-all-timesheet" class="row-checkbox" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                </th>
+                <th style="background-color: #ffffff !important; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Project / Task</th>
+                <th style="background-color: #ffffff !important; width: 130px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Date</th>
+                <th style="background-color: #ffffff !important; width: 120px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Start</th>
+                <th style="background-color: #ffffff !important; width: 120px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">End</th>
+                <th style="background-color: #ffffff !important; width: 110px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Duration</th>
+                <th style="background-color: #ffffff !important; width: 100px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Billable</th>
+                <th style="background-color: #ffffff !important; width: 48px; padding: 12px 16px; text-align: center; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Actions</th>
               </tr>
             </thead>
             <tbody id="timesheet-list">
-              <tr>
-                <td><span class="timeline__color-dot" style="background:var(--clr-project-blue);"></span></td>
-                <td>
-                  <div id="ts-101-view"><strong>Website Redesign</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Homepage wireframes &middot; Acme Corp</span></div>
-                  <div id="ts-101-edit" class="d-none">
-                    <div class="form-group" style="margin-bottom:0.25rem;">
-                      <input type="text" class="form-control small" value="Website Redesign" />
-                    </div>
-                    <div class="form-group" style="margin-bottom:0;">
-                      <input type="text" class="form-control small" value="Homepage wireframes" />
-                    </div>
-                  </div>
+              <tr style="border-bottom: 1px solid #e4eaee; background: #ffffff;">
+                <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                  <input type="checkbox" class="row-checkbox" data-id="1" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
                 </td>
-                <td id="ts-101-date-view">2026-12-14</td>
-                <td id="ts-101-start-view">09:00</td>
-                <td id="ts-101-end-view">11:30</td>
-                <td id="ts-101-dur-view">2h 30m</td>
-                <td><svg viewBox="0 0 24 24" style="width:16px; height:16px; fill:none; stroke:var(--clr-success); stroke-width:2.5;"><polyline points="20 6 9 17 4 12"/></svg></td>
-                <td>
-                  <button class="btn btn--ghost btn--sm" data-edit-toggle data-edit-target="ts-101"><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
-                  <button class="btn btn--ghost btn--sm" data-delete-row><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                <td style="padding: 12px 16px; vertical-align: middle;"><span class="timeline__color-dot" style="background:var(--clr-project-blue);"></span> <div id="ts-101-view"><strong>Website Redesign</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Homepage wireframes &middot; Acme Corp</span></div></td>
+                <td id="ts-101-date-view" style="padding: 12px 16px; vertical-align: middle;">2026-12-14</td>
+                <td id="ts-101-start-view" style="padding: 12px 16px; vertical-align: middle;">09:00</td>
+                <td id="ts-101-end-view" style="padding: 12px 16px; vertical-align: middle;">11:30</td>
+                <td id="ts-101-dur-view" style="padding: 12px 16px; vertical-align: middle;">2h 30m</td>
+                <td style="padding: 12px 16px; vertical-align: middle;"><svg viewBox="0 0 24 24" style="width:16px; height:16px; fill:none; stroke:var(--clr-success); stroke-width:2.5;"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                  <button class="btn btn--ghost btn--sm actions-menu-btn" data-id="1" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                    <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                  </button>
                 </td>
               </tr>
-              <tr>
-                <td><span class="timeline__color-dot" style="background:var(--clr-project-pink);"></span></td>
-                <td>
-                  <div id="ts-102-view"><strong>Mobile App</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">API integration &middot; Startup Labs</span></div>
-                  <div id="ts-102-edit" class="d-none">
-                    <div class="form-group" style="margin-bottom:0.25rem;">
-                      <input type="text" class="form-control small" value="Mobile App" />
-                    </div>
-                    <div class="form-group" style="margin-bottom:0;">
-                      <input type="text" class="form-control small" value="API integration" />
-                    </div>
-                  </div>
+              <tr style="border-bottom: 1px solid #e4eaee; background: #f8fafb;">
+                <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                  <input type="checkbox" class="row-checkbox" data-id="2" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
                 </td>
-                <td id="ts-102-date-view">2026-12-14</td>
-                <td id="ts-102-start-view">13:00</td>
-                <td id="ts-102-end-view">15:45</td>
-                <td id="ts-102-dur-view">2h 45m</td>
-                <td><svg viewBox="0 0 24 24" style="width:16px; height:16px; fill:none; stroke:var(--clr-success); stroke-width:2.5;"><polyline points="20 6 9 17 4 12"/></svg></td>
-                <td>
-                  <button class="btn btn--ghost btn--sm" data-edit-toggle data-edit-target="ts-102"><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
-                  <button class="btn btn--ghost btn--sm" data-delete-row><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                <td style="padding: 12px 16px; vertical-align: middle;"><span class="timeline__color-dot" style="background:var(--clr-project-pink);"></span> <div id="ts-102-view"><strong>Mobile App</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">API integration &middot; Startup Labs</span></div></td>
+                <td id="ts-102-date-view" style="padding: 12px 16px; vertical-align: middle;">2026-12-14</td>
+                <td id="ts-102-start-view" style="padding: 12px 16px; vertical-align: middle;">13:00</td>
+                <td id="ts-102-end-view" style="padding: 12px 16px; vertical-align: middle;">15:45</td>
+                <td id="ts-102-dur-view" style="padding: 12px 16px; vertical-align: middle;">2h 45m</td>
+                <td style="padding: 12px 16px; vertical-align: middle;"><svg viewBox="0 0 24 24" style="width:16px; height:16px; fill:none; stroke:var(--clr-success); stroke-width:2.5;"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                  <button class="btn btn--ghost btn--sm actions-menu-btn" data-id="2" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                    <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                  </button>
                 </td>
               </tr>
-              <tr>
-                <td><span class="timeline__color-dot" style="background:var(--clr-project-orange);"></span></td>
-                <td>
-                  <div id="ts-103-view"><strong>Brand Identity</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Logo concepts &middot; Creative Co</span></div>
-                  <div id="ts-103-edit" class="d-none">
-                    <div class="form-group" style="margin-bottom:0.25rem;">
-                      <input type="text" class="form-control small" value="Brand Identity" />
-                    </div>
-                    <div class="form-group" style="margin-bottom:0;">
-                      <input type="text" class="form-control small" value="Logo concepts" />
-                    </div>
-                  </div>
+              <tr style="border-bottom: 1px solid #e4eaee; background: #ffffff;">
+                <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                  <input type="checkbox" class="row-checkbox" data-id="3" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
                 </td>
-                <td id="ts-103-date-view">2026-12-13</td>
-                <td id="ts-103-start-view">10:00</td>
-                <td id="ts-103-end-view">12:15</td>
-                <td id="ts-103-dur-view">2h 15m</td>
-                <td><svg viewBox="0 0 24 24" style="width:16px; height:16px; fill:none; stroke:var(--clr-success); stroke-width:2.5;"><polyline points="20 6 9 17 4 12"/></svg></td>
-                <td>
-                  <button class="btn btn--ghost btn--sm" data-edit-toggle data-edit-target="ts-103"><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
-                  <button class="btn btn--ghost btn--sm" data-delete-row><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                <td style="padding: 12px 16px; vertical-align: middle;"><span class="timeline__color-dot" style="background:var(--clr-project-orange);"></span> <div id="ts-103-view"><strong>Brand Identity</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Logo concepts &middot; Creative Co</span></div></td>
+                <td id="ts-103-date-view" style="padding: 12px 16px; vertical-align: middle;">2026-12-13</td>
+                <td id="ts-103-start-view" style="padding: 12px 16px; vertical-align: middle;">10:00</td>
+                <td id="ts-103-end-view" style="padding: 12px 16px; vertical-align: middle;">12:15</td>
+                <td id="ts-103-dur-view" style="padding: 12px 16px; vertical-align: middle;">2h 15m</td>
+                <td style="padding: 12px 16px; vertical-align: middle;"><svg viewBox="0 0 24 24" style="width:16px; height:16px; fill:none; stroke:var(--clr-success); stroke-width:2.5;"><polyline points="20 6 9 17 4 12"/></svg></td>
+                <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                  <button class="btn btn--ghost btn--sm actions-menu-btn" data-id="3" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                    <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                  </button>
                 </td>
               </tr>
-              <tr>
-                <td><span class="timeline__color-dot" style="background:var(--clr-project-blue);"></span></td>
-                <td>
-                  <div id="ts-104-view"><strong>Website Redesign</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Client feedback call &middot; Acme Corp</span></div>
-                  <div id="ts-104-edit" class="d-none">
-                    <div class="form-group" style="margin-bottom:0.25rem;">
-                      <input type="text" class="form-control small" value="Website Redesign" />
-                    </div>
-                    <div class="form-group" style="margin-bottom:0;">
-                      <input type="text" class="form-control small" value="Client feedback call" />
-                    </div>
-                  </div>
+              <tr style="background: #f8fafb;">
+                <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                  <input type="checkbox" class="row-checkbox" data-id="4" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
                 </td>
-                <td id="ts-104-date-view">2026-12-13</td>
-                <td id="ts-104-start-view">14:00</td>
-                <td id="ts-104-end-view">14:45</td>
-                <td id="ts-104-dur-view">45m</td>
-                <td><span style="color:var(--clr-text-muted);">&mdash;</span></td>
-                <td>
-                  <button class="btn btn--ghost btn--sm" data-edit-toggle data-edit-target="ts-104"><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg></button>
-                  <button class="btn btn--ghost btn--sm" data-delete-row><svg viewBox="0 0 24 24" style="width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></button>
+                <td style="padding: 12px 16px; vertical-align: middle;"><span class="timeline__color-dot" style="background:var(--clr-project-blue);"></span> <div id="ts-104-view"><strong>Website Redesign</strong><br><span style="font-size:var(--font-size-sm); color:var(--clr-text-muted);">Client feedback call &middot; Acme Corp</span></div></td>
+                <td id="ts-104-date-view" style="padding: 12px 16px; vertical-align: middle;">2026-12-13</td>
+                <td id="ts-104-start-view" style="padding: 12px 16px; vertical-align: middle;">14:00</td>
+                <td id="ts-104-end-view" style="padding: 12px 16px; vertical-align: middle;">14:45</td>
+                <td id="ts-104-dur-view" style="padding: 12px 16px; vertical-align: middle;">45m</td>
+                <td style="padding: 12px 16px; vertical-align: middle;"><span style="color:var(--clr-text-muted);">&mdash;</span></td>
+                <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                  <button class="btn btn--ghost btn--sm actions-menu-btn" data-id="4" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                    <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                  </button>
                 </td>
               </tr>
             </tbody>
@@ -210,11 +186,7 @@
       </div>
 
       <!-- Inline edit save handlers (HTMX) -->
-      <div id="ts-101-save" hx-post="/api/timesheet/101" hx-swap="none" hx-on::after-request="document.getElementById('ts-101-view').classList.remove('d-none'); document.getElementById('ts-101-edit').classList.add('d-none'); toast('Entry updated');" class="d-none"></div>
-      <div id="ts-102-save" hx-post="/api/timesheet/102" hx-swap="none" hx-on::after-request="document.getElementById('ts-102-view').classList.remove('d-none'); document.getElementById('ts-102-edit').classList.add('d-none'); toast('Entry updated');" class="d-none"></div>
-      <div id="ts-103-save" hx-post="/api/timesheet/103" hx-swap="none" hx-on::after-request="document.getElementById('ts-103-view').classList.remove('d-none'); document.getElementById('ts-103-edit').classList.add('d-none'); toast('Entry updated');" class="d-none"></div>
-      <div id="ts-104-save" hx-post="/api/timesheet/104" hx-swap="none" hx-on::after-request="document.getElementById('ts-104-view').classList.remove('d-none'); document.getElementById('ts-104-edit').classList.add('d-none'); toast('Entry updated');" class="d-none"></div>
-    </div>
+      </div>
   </div>
 
   </div>
@@ -228,6 +200,27 @@
   </script>
 
 
+
+
+  <!-- Actions Popup Menu -->
+  <div id="actions-popup" class="actions-popup" style="display: none; position: fixed; z-index: 1000; background: #ffffff; border: 1px solid #e4eaee; border-radius: 8px; box-shadow: 0 8px 24px rgba(38, 50, 56, 0.18); min-width: 200px; padding: 0.5rem;">
+    <div class="actions-menu-item" data-action="edit" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; color: #333333; font-size: 13px; cursor: pointer; border-radius: 4px; transition: background 0.15s ease;">
+      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+      <span>Edit</span>
+    </div>
+    <div class="actions-menu-item" data-action="duplicate" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; color: #333333; font-size: 13px; cursor: pointer; border-radius: 4px; transition: background 0.15s ease;">
+      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+      <span>Duplicate</span>
+    </div>
+    <div class="actions-menu-item" data-action="deactivate" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; color: #eb5757; font-size: 13px; cursor: pointer; border-radius: 4px; transition: background 0.15s ease;">
+      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
+      <span>Deactivate</span>
+    </div>
+    <div class="actions-menu-item" data-action="delete" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; color: #eb5757; font-size: 13px; cursor: pointer; border-radius: 4px; transition: background 0.15s ease;">
+      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+      <span>Delete</span>
+    </div>
+  </div>
 
 </body>
 </html>

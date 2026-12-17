@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tasks — Clockify</title>
+  <link rel="stylesheet" href="assets/css/design-system.css?v=14" />
+  <script src="https://unpkg.com/htmx.org@2.0.0"></script>
+</head>
+<body>
+  <div id="toast-container" class="toast-container"></div>
+
+  <div class="app tasks-page team-page">
+    <aside class="sidebar team-sidebar">
+    <div class="sidebar__brand">
+      <a href="dashboard.html" aria-label="Clockify">
+        <span class="sidebar__logo" aria-hidden="true">C</span>
+        <span>clockify</span>
+      </a>
+    </div>
+    <nav class="sidebar__nav">
+      <div class="sidebar__section-title">Time tracking</div>
+      <a class="sidebar__item" href="timer.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke-width="2"/><polyline points="12 6 12 12 16 14" fill="none" stroke-width="2"/></svg>Timer</span></a>
+      <a class="sidebar__item" href="timesheet.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" fill="none" stroke-width="2"/><line x1="16" y1="16" x2="12" y2="20" stroke-width="2"/><line x1="12" y1="20" x2="8" y2="12" stroke-width="2"/></svg>Timesheet</span></a>
+      <a class="sidebar__item" href="calendar.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2" fill="none" stroke-width="2"/><line x1="16" y1="2" x2="16" y2="6" stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6" stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10" stroke-width="2"/></svg>Calendar</span></a>
+      <a class="sidebar__item" href="activity.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" fill="none" stroke-width="2"/></svg>Activity</span></a>
+      <div class="sidebar__section-title">Reports &amp; invoicing</div>
+      <a class="sidebar__item" href="reports.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><line x1="18" y1="20" x2="18" y2="5" stroke-width="2"/><line x1="12" y1="20" x2="12" y2="5" stroke-width="2"/><line x1="6" y1="20" x2="6" y2="5" stroke-width="2"/></svg>Reports</span></a>
+      <a class="sidebar__item" href="invoicing.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="none" stroke-width="2"/></svg>Invoicing</span></a>
+      <div class="sidebar__section-title">Team &amp; planning</div>
+      <a class="sidebar__item" href="team.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" fill="none" stroke-width="2"/><circle cx="9" cy="7" r="4" fill="none" stroke-width="2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke-width="2"/><path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke-width="2"/></svg>Team</span></a>
+      <a class="sidebar__item" href="clients.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4-4v2" fill="none" stroke-width="2"/><circle cx="9" cy="7" r="4" fill="none" stroke-width="2"/><path d="M23 21v-2a4 4 0 0 0-3-3.87" fill="none" stroke-width="2"/><path d="M16 3.13a4 4 0 0 1 0 7.75" fill="none" stroke-width="2"/></svg>Clients</span></a>
+      <a class="sidebar__item sidebar__item--active" href="projects.html"><span class="sidebar__item-content" style="background: #ffffff;"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="none" stroke-width="2"/><line x1="12" y1="2" x2="12" y2="22" stroke-width="2"/><line x1="2" y1="7" x2="22" y2="7" stroke-width="2"/></svg>Projects</span></a>
+      <a class="sidebar__item" href="scheduling.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2" fill="none" stroke-width="2"/><line x1="16" y1="2" x2="16" y2="6" stroke-width="2"/><line x1="8" y1="2" x2="8" y2="6" stroke-width="2"/><line x1="3" y1="10" x2="21" y2="10" stroke-width="2"/></svg>Scheduling</span></a>
+      <a class="sidebar__item" href="time-off.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" fill="none" stroke-width="2"/></svg>Time off</span></a>
+      <div class="sidebar__section-title">Rates &amp; expenses</div>
+      <a class="sidebar__item" href="rates.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23" stroke-width="2"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0-7H6" fill="none" stroke-width="2"/></svg>Rates</span></a>
+      <a class="sidebar__item" href="expenses.html"><span class="sidebar__item-content"><svg viewBox="0 0 24 24"><line x1="12" y1="3" x2="12" y2="21" stroke-width="2"/><line x1="3" y1="12" x2="21" y2="12" stroke-width="2"/><path d="M7 17H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h3m3 4v5.5m6-4.5V17h3m-3-3h-3" fill="none" stroke-width="2"/></svg>Expenses</span></a>
+      </nav>
+      <div class="sidebar__footer">
+        <button class="sidebar__logout" onclick="location.href='login.html'">
+          <span>Log out</span>
+          <svg viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" fill="none" stroke-width="2"/><polyline points="16 17 21 12 16 7" fill="none" stroke-width="2"/><line x1="21" y1="12" x2="9" y2="12" fill="none" stroke-width="2"/></svg>
+        </button>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="header">
+        <div class="header__left">
+          <button class="btn btn--ghost" onclick="toggleSidebar()" aria-label="Toggle sidebar" style="padding:0.4rem; display:none;">
+            <svg viewBox="0 0 24 24"><line x1="3" y1="12" x2="21" y2="12" stroke-width="2"/><line x1="3" y1="6" x2="21" y2="6" stroke-width="2"/><line x1="3" y1="18" x2="21" y2="18" stroke-width="2"/></svg>
+          </button>
+          <div class="header__workspace">
+            <span class="header__workspace-mark">A</span>
+            <span>Acme Corp</span><span class="header__workspace-more">&#8943;</span>
+          </div>
+        </div>
+        <div class="header__right">
+          <button class="btn btn--ghost btn--sm" aria-label="Notifications" style="padding:0.4rem;"><svg viewBox="0 0 24 24" style="width:18px; height:18px;"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9" fill="none" stroke-width="2"/><path d="M13.73 21a2 2 0 0 1-3.46 0" fill="none" stroke-width="2"/></svg></button>
+          <button class="btn btn--ghost" aria-label="User profile">
+            <span class="avatar" style="margin-right:0.5rem;">AR</span>
+            Alex Rivera
+          </button>
+        </div>
+      </header>
+
+      <div class="page">
+        <div class="page__header">
+          <div style="display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap;">
+            <div style="flex:1; min-width:200px;">
+              <h1 class="page__title">Tasks</h1>
+              <p class="page__subtitle">Track time on your tasks.</p>
+            </div>
+            <div style="display:flex; align-items:center; gap:1rem; flex-wrap:wrap;">
+              <div class="search-input-wrapper" style="position:relative; max-width:360px; width:100%;">
+                <svg class="search-icon" viewBox="0 0 24 24" style="position:absolute; left:12px; top:50%; transform:translateY(-50%); width:18px; height:18px; fill:none; stroke:#999; stroke-width:2; pointer-events:none;"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+                <input type="search" class="form-control search-input" placeholder="Search tasks..." style="padding-left:44px; background:#fff; border:1px solid #c6d2d9; border-radius:6px; box-shadow:0 1px 2px rgba(38,50,56,0.05); width:100%; box-sizing:border-box;">
+              </div>
+              <button class="btn btn--primary" style="background:#f2f6f8; color:#333; border-color:#f2f6f8; box-shadow:0 1px 2px rgba(38,50,56,0.05);" onclick="addTask()"><svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19" stroke-width="2"/><line x1="5" y1="12" x2="19" y2="12" stroke-width="2"/></svg> New task</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__body" style="padding:0;">
+            <table class="table team-table" style="width: 100%; border-collapse: collapse; font-size: 13px;">
+              <thead style="background-color: #ffffff !important;">
+                <tr style="border-bottom: 1px solid #e4eaee;">
+                  <th style="background-color: #ffffff !important; width: 48px; padding: 12px 16px; text-align: center; font-weight: 400; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">
+                    <input type="checkbox" id="select-all-tasks" class="row-checkbox" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                  </th>
+                  <th style="background-color: #ffffff !important; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Name</th>
+                  <th style="background-color: #ffffff !important; width: 200px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Client</th>
+                  <th style="background-color: #ffffff !important; width: 140px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Tracked</th>
+                  <th style="background-color: #ffffff !important; width: 150px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Progress</th>
+                  <th style="background-color: #ffffff !important; width: 120px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Access</th>
+                  <th style="background-color: #ffffff !important; width: 100px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Status</th>
+                  <th style="background-color: #ffffff !important; width: 100px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Note</th>
+                  <th style="background-color: #ffffff !important; width: 100px; padding: 12px 16px; text-align: left; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Setting</th>
+                  <th style="background-color: #ffffff !important; width: 48px; padding: 12px 16px; text-align: center; font-weight: 400; color: #999999; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="tasks-list">
+                <tr style="border-bottom: 1px solid #e4eaee; background: #ffffff;">
+                  <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                    <input type="checkbox" class="row-checkbox" data-id="t1" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                  </td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><strong>Website Redesign</strong></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">Acme Corp</td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">124.5h</td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">
+                    <div style="display:flex; align-items:center; gap:8px;">
+                      <div style="width:100px; height:6px; background:#e4eaee; border-radius:3px;">
+                        <div style="width:65%; height:100%; background:#03a9f4; border-radius:3px;"></div>
+                      </div>
+                      <span style="font-size:11px; color:#03a9f4;">65%</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><span style="color:#03a9f4;">Public</span></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><span class="badge badge--success">Active</span></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">Create wireframes</td>
+                  <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                    <button class="btn btn--ghost btn--sm actions-menu-btn" data-id="t1" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                    </button>
+                  </td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e4eaee; background: #ffffff;">
+                  <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                    <input type="checkbox" class="row-checkbox" data-id="t2" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                  </td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><strong>Mobile App Development</strong></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">Startup Labs</td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">89.0h</td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">
+                    <div style="display:flex; align-items:center; gap:8px;">
+                      <div style="width:100px; height:6px; background:#e4eaee; border-radius:3px;">
+                        <div style="width:40%; height:100%; background:#03a9f4; border-radius:3px;"></div>
+                      </div>
+                      <span style="font-size:11px; color:#03a9f4;">40%</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><span style="color:#999999;">Private</span></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><span class="badge badge--warning">Draft</span></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">API integration</td>
+                  <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                    <button class="btn btn--ghost btn--sm actions-menu-btn" data-id="t2" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                    </button>
+                  </td>
+                </tr>
+                <tr style="border-bottom: 1px solid #e4eaee; background: #ffffff;">
+                  <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                    <input type="checkbox" class="row-checkbox" data-id="t3" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                  </td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><strong>Brand Identity</strong></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">Creative Co</td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">65.0h</td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">
+                    <div style="display:flex; align-items:center; gap:8px;">
+                      <div style="width:100px; height:6px; background:#e4eaee; border-radius:3px;">
+                        <div style="width:85%; height:100%; background:#03a9f4; border-radius:3px;"></div>
+                      </div>
+                      <span style="font-size:11px; color:#03a9f4;">85%</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><span style="color:#03a9f4;">Public</span></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><span class="badge badge--success">Active</span></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">Logo concepts</td>
+                  <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                    <button class="btn btn--ghost btn--sm actions-menu-btn" data-id="t3" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                    </button>
+                  </td>
+                </tr>
+                <tr style="background: #ffffff;">
+                  <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                    <input type="checkbox" class="row-checkbox" data-id="t4" style="width: 16px; height: 16px; accent-color: #03a9f4; cursor: pointer;">
+                  </td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><strong>Internal Tools</strong></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">Acme Corp</td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">42.0h</td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">
+                    <div style="display:flex; align-items:center; gap:8px;">
+                      <div style="width:100px; height:6px; background:#e4eaee; border-radius:3px;">
+                        <div style="width:25%; height:100%; background:#03a9f4; border-radius:3px;"></div>
+                      </div>
+                      <span style="font-size:11px; color:#03a9f4;">25%</span>
+                    </div>
+                  </td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><span style="color:#999999;">Private</span></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;"><span class="badge badge--danger">Declined</span></td>
+                  <td style="padding: 12px 16px; vertical-align: middle;">Refactor code</td>
+                  <td style="padding: 12px 16px; vertical-align: middle; text-align: center;">
+                    <button class="btn btn--ghost btn--sm actions-menu-btn" data-id="t4" style="padding: 6px; border-radius: 4px;" aria-label="More actions">
+                      <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg>
+                    </button>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div style="margin-top:1.5rem;">
+          <div class="empty-state" style="padding:1rem;">
+            <div style="font-size:var(--font-size-sm); color:var(--clr-text-secondary);">Use the checkboxes to select multiple tasks. Click the three-dot menu to archive.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Actions Popup Menu -->
+    <div id="actions-popup" class="actions-popup" style="display: none; position: fixed; z-index: 1000; background: #ffffff; border: 1px solid #e4eaee; border-radius: 8px; box-shadow: 0 8px 24px rgba(38, 50, 56, 0.18); min-width: 200px; padding: 0.5rem;">
+      <div class="actions-menu-item" data-action="archive" style="display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; color: #333333; font-size: 13px; cursor: pointer; border-radius: 4px; transition: background 0.15s ease;">
+        <svg viewBox="0 0 24 24" style="width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2;"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><rect x="4" y="7" width="16" height="4"/></svg>
+        <span>Archive</span>
+      </div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+    <script>
+      // Actions menu
+      let currentActionsBtn = null;
+      const actionsPopup = document.getElementById('actions-popup');
+      const actionsMenuItems = document.querySelectorAll('.actions-menu-item');
+
+      document.querySelectorAll('.actions-menu-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          currentActionsBtn = btn;
+          const rect = btn.getBoundingClientRect();
+          actionsPopup.style.left = rect.left + 'px';
+          actionsPopup.style.top = (rect.bottom + 4) + 'px';
+          actionsPopup.style.display = 'block';
+        });
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!actionsPopup.contains(e.target) && !e.target.closest('.actions-menu-btn')) {
+          actionsPopup.style.display = 'none';
+        }
+      });
+
+      actionsMenuItems.forEach(item => {
+        item.addEventListener('click', () => {
+          const action = item.dataset.action;
+          const id = currentActionsBtn?.dataset.id;
+          console.log(`Action: ${action}, ID: ${id}`);
+          toast(`${action} task`);
+          actionsPopup.style.display = 'none';
+        });
+        item.addEventListener('mouseenter', () => item.style.background = '#f2f6f8');
+        item.addEventListener('mouseleave', () => item.style.background = 'transparent');
+      });
+
+      // Select all checkbox
+      const selectAllCheckbox = document.getElementById('select-all-tasks');
+      if (selectAllCheckbox) {
+        selectAllCheckbox.addEventListener('change', (e) => {
+          document.querySelectorAll('.row-checkbox').forEach(cb => cb.checked = e.target.checked);
+        });
+      }
+
+      function addTask() {
+        toast('Add task form would open here (modal).');
+      }
+    </script>
+  </body>
+</html>
